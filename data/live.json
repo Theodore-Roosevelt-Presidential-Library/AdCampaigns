@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-27T13:45:10+00:00",
+  "as_of": "2026-11-30T13:45:14+00:00",
   "source": "meta-ads-mcp",
   "account": {
     "id": "act_1085868274425806",
     "name": "TRPL Meta Credit (US)",
     "currency": "USD",
-    "amount_spent": 26134.55
+    "amount_spent": 35647.41
   },
   "campaigns": [
     {
@@ -18,11 +18,11 @@
       "start_time": "2026-11-23T00:00:00-0700",
       "stop_time": "2026-12-20T23:59:00-0700",
       "insights": {
-        "spend": 598.51,
-        "impressions": 35960,
-        "reach": 21809,
-        "clicks": 3566,
-        "ctr": 9.92
+        "spend": 1006.31,
+        "impressions": 53471,
+        "reach": 29982,
+        "clicks": 5056,
+        "ctr": 9.46
       },
       "ads": [
         {
@@ -32,9 +32,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 146.76,
-            "impressions": 9743,
-            "clicks": 820
+            "spend": 274.11,
+            "impressions": 15247,
+            "clicks": 1192
           }
         },
         {
@@ -44,9 +44,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 388.29,
-            "impressions": 22767,
-            "clicks": 2447
+            "spend": 578.45,
+            "impressions": 31442,
+            "clicks": 3224
           }
         },
         {
@@ -56,9 +56,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 14.59,
-            "impressions": 729,
-            "clicks": 81
+            "spend": 42.59,
+            "impressions": 1775,
+            "clicks": 189
           }
         },
         {
@@ -68,9 +68,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 48.87,
-            "impressions": 2721,
-            "clicks": 218
+            "spend": 111.16,
+            "impressions": 5007,
+            "clicks": 451
           }
         }
       ]
@@ -85,11 +85,11 @@
       "start_time": "2026-11-25T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 538.45,
-        "impressions": 38588,
-        "reach": 37096,
-        "clicks": 5342,
-        "ctr": 13.84
+        "spend": 1219.66,
+        "impressions": 78730,
+        "reach": 70007,
+        "clicks": 11475,
+        "ctr": 14.58
       },
       "ads": [
         {
@@ -111,9 +111,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1.14,
-            "impressions": 235,
-            "clicks": 19
+            "spend": 3.88,
+            "impressions": 624,
+            "clicks": 52
           }
         },
         {
@@ -135,9 +135,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 3.43,
-            "impressions": 281,
-            "clicks": 8
+            "spend": 3.52,
+            "impressions": 289,
+            "clicks": 9
           }
         },
         {
@@ -147,9 +147,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 6.53,
-            "impressions": 862,
-            "clicks": 55
+            "spend": 20.51,
+            "impressions": 1963,
+            "clicks": 167
           }
         },
         {
@@ -159,9 +159,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.21,
-            "impressions": 24,
-            "clicks": 2
+            "spend": 0.3,
+            "impressions": 30,
+            "clicks": 4
           }
         },
         {
@@ -171,9 +171,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 73.59,
-            "impressions": 6245,
-            "clicks": 810
+            "spend": 181.01,
+            "impressions": 14508,
+            "clicks": 1945
           }
         },
         {
@@ -195,8 +195,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.04,
-            "impressions": 11,
+            "spend": 0.05,
+            "impressions": 13,
             "clicks": 1
           }
         },
@@ -219,9 +219,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 453.03,
-            "impressions": 30827,
-            "clicks": 4442
+            "spend": 1009.85,
+            "impressions": 61195,
+            "clicks": 9292
           }
         },
         {
@@ -231,8 +231,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.23,
-            "impressions": 30,
+            "spend": 0.29,
+            "impressions": 35,
             "clicks": 4
           }
         }
@@ -248,11 +248,11 @@
       "start_time": "2026-11-25T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 388.42,
-        "impressions": 40900,
-        "reach": 34452,
-        "clicks": 3332,
-        "ctr": 8.15
+        "spend": 969.12,
+        "impressions": 94639,
+        "reach": 72071,
+        "clicks": 7326,
+        "ctr": 7.74
       },
       "ads": [
         {
@@ -262,9 +262,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 32.79,
-            "impressions": 3611,
-            "clicks": 296
+            "spend": 161.17,
+            "impressions": 14273,
+            "clicks": 1294
           }
         },
         {
@@ -274,9 +274,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 5.86,
-            "impressions": 723,
-            "clicks": 41
+            "spend": 14.67,
+            "impressions": 1816,
+            "clicks": 106
           }
         },
         {
@@ -286,9 +286,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 11.2,
-            "impressions": 1640,
-            "clicks": 97
+            "spend": 37.64,
+            "impressions": 4542,
+            "clicks": 290
           }
         },
         {
@@ -298,9 +298,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 185.63,
-            "impressions": 17940,
-            "clicks": 1443
+            "spend": 454.44,
+            "impressions": 41869,
+            "clicks": 3122
           }
         },
         {
@@ -310,9 +310,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 150.74,
-            "impressions": 16517,
-            "clicks": 1437
+            "spend": 295.1,
+            "impressions": 31071,
+            "clicks": 2476
           }
         },
         {
@@ -322,9 +322,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2.2,
-            "impressions": 469,
-            "clicks": 18
+            "spend": 6.1,
+            "impressions": 1068,
+            "clicks": 38
           }
         }
       ]
@@ -339,11 +339,11 @@
       "start_time": "2026-11-24T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 826.93,
-        "impressions": 56677,
-        "reach": 22626,
-        "clicks": 4046,
-        "ctr": 7.14
+        "spend": 1798.27,
+        "impressions": 120742,
+        "reach": 44541,
+        "clicks": 8340,
+        "ctr": 6.91
       },
       "ads": [
         {
@@ -353,9 +353,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 152.24,
-            "impressions": 8267,
-            "clicks": 631
+            "spend": 281.42,
+            "impressions": 15168,
+            "clicks": 1087
           }
         },
         {
@@ -365,9 +365,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 46.86,
-            "impressions": 2761,
-            "clicks": 157
+            "spend": 72.29,
+            "impressions": 4408,
+            "clicks": 227
           }
         },
         {
@@ -377,9 +377,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 52.37,
-            "impressions": 3951,
-            "clicks": 308
+            "spend": 127.22,
+            "impressions": 9738,
+            "clicks": 791
           }
         },
         {
@@ -389,9 +389,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 61.59,
-            "impressions": 4514,
-            "clicks": 342
+            "spend": 131.41,
+            "impressions": 10021,
+            "clicks": 684
           }
         },
         {
@@ -401,9 +401,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 11.02,
-            "impressions": 1032,
-            "clicks": 40
+            "spend": 26.14,
+            "impressions": 2258,
+            "clicks": 95
           }
         },
         {
@@ -413,9 +413,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 50.25,
-            "impressions": 5185,
-            "clicks": 307
+            "spend": 123.22,
+            "impressions": 11083,
+            "clicks": 751
           }
         },
         {
@@ -425,9 +425,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 22.66,
-            "impressions": 1384,
-            "clicks": 134
+            "spend": 47.82,
+            "impressions": 2749,
+            "clicks": 273
           }
         },
         {
@@ -437,9 +437,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 216.53,
-            "impressions": 13296,
-            "clicks": 1034
+            "spend": 488.77,
+            "impressions": 28865,
+            "clicks": 2118
           }
         },
         {
@@ -449,9 +449,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 8.62,
-            "impressions": 672,
-            "clicks": 42
+            "spend": 25.9,
+            "impressions": 1651,
+            "clicks": 114
           }
         },
         {
@@ -461,9 +461,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 21.36,
-            "impressions": 1578,
-            "clicks": 95
+            "spend": 80.22,
+            "impressions": 5164,
+            "clicks": 360
           }
         },
         {
@@ -473,9 +473,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 149.11,
-            "impressions": 10412,
-            "clicks": 782
+            "spend": 306.54,
+            "impressions": 21492,
+            "clicks": 1456
           }
         },
         {
@@ -485,9 +485,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 35.06,
-            "impressions": 3664,
-            "clicks": 178
+            "spend": 87.32,
+            "impressions": 8145,
+            "clicks": 384
           }
         }
       ]
@@ -502,11 +502,11 @@
       "start_time": "2026-11-25T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 677.82,
-        "impressions": 59694,
-        "reach": 54434,
-        "clicks": 7729,
-        "ctr": 12.95
+        "spend": 1708.13,
+        "impressions": 133368,
+        "reach": 109150,
+        "clicks": 17763,
+        "ctr": 13.32
       },
       "ads": [
         {
@@ -516,9 +516,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.29,
-            "impressions": 42,
-            "clicks": 3
+            "spend": 0.39,
+            "impressions": 61,
+            "clicks": 4
           }
         },
         {
@@ -528,9 +528,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 379.87,
-            "impressions": 34917,
-            "clicks": 4309
+            "spend": 788.91,
+            "impressions": 66834,
+            "clicks": 8571
           }
         },
         {
@@ -540,9 +540,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 232.39,
-            "impressions": 18468,
-            "clicks": 2711
+            "spend": 700.66,
+            "impressions": 49117,
+            "clicks": 7181
           }
         },
         {
@@ -552,9 +552,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 34.11,
-            "impressions": 2878,
-            "clicks": 364
+            "spend": 124.83,
+            "impressions": 8153,
+            "clicks": 1102
           }
         },
         {
@@ -564,9 +564,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 11.27,
-            "impressions": 952,
-            "clicks": 94
+            "spend": 19.1,
+            "impressions": 1520,
+            "clicks": 168
           }
         },
         {
@@ -576,9 +576,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.21,
-            "impressions": 33,
-            "clicks": 5
+            "spend": 0.27,
+            "impressions": 40,
+            "clicks": 7
           }
         },
         {
@@ -588,9 +588,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 4.52,
-            "impressions": 439,
-            "clicks": 47
+            "spend": 26.11,
+            "impressions": 2087,
+            "clicks": 232
           }
         },
         {
@@ -600,9 +600,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 11.93,
-            "impressions": 1566,
-            "clicks": 175
+            "spend": 44.25,
+            "impressions": 5112,
+            "clicks": 475
           }
         },
         {
@@ -612,8 +612,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.14,
-            "impressions": 21,
+            "spend": 0.17,
+            "impressions": 23,
             "clicks": 0
           }
         },
@@ -624,9 +624,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 3.09,
-            "impressions": 378,
-            "clicks": 21
+            "spend": 3.44,
+            "impressions": 421,
+            "clicks": 23
           }
         }
       ]
@@ -641,11 +641,11 @@
       "start_time": "2026-11-21T23:16:28-0700",
       "stop_time": "2026-12-23T23:59:00-0700",
       "insights": {
-        "spend": 1774.24,
-        "impressions": 263834,
-        "reach": 169020,
-        "clicks": 19213,
-        "ctr": 7.28
+        "spend": 2920.76,
+        "impressions": 420129,
+        "reach": 232623,
+        "clicks": 27056,
+        "ctr": 6.44
       },
       "ads": [
         {
@@ -655,9 +655,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 59.02,
-            "impressions": 7205,
-            "clicks": 862
+            "spend": 100.92,
+            "impressions": 11794,
+            "clicks": 1275
           }
         },
         {
@@ -667,9 +667,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.2,
-            "impressions": 49,
-            "clicks": 1
+            "spend": 0.55,
+            "impressions": 112,
+            "clicks": 4
           }
         },
         {
@@ -679,9 +679,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2.36,
-            "impressions": 360,
-            "clicks": 32
+            "spend": 3.08,
+            "impressions": 452,
+            "clicks": 33
           }
         },
         {
@@ -691,8 +691,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.46,
-            "impressions": 94,
+            "spend": 0.85,
+            "impressions": 139,
             "clicks": 4
           }
         },
@@ -703,9 +703,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.39,
-            "impressions": 144,
-            "clicks": 7
+            "spend": 0.8,
+            "impressions": 224,
+            "clicks": 9
           }
         },
         {
@@ -715,9 +715,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1.5,
-            "impressions": 251,
-            "clicks": 25
+            "spend": 1.89,
+            "impressions": 308,
+            "clicks": 27
           }
         },
         {
@@ -727,9 +727,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 136.08,
-            "impressions": 15534,
-            "clicks": 1302
+            "spend": 210.22,
+            "impressions": 23847,
+            "clicks": 1918
           }
         },
         {
@@ -739,9 +739,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.4,
-            "impressions": 103,
-            "clicks": 4
+            "spend": 0.91,
+            "impressions": 219,
+            "clicks": 7
           }
         },
         {
@@ -751,9 +751,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 65.91,
-            "impressions": 15902,
-            "clicks": 613
+            "spend": 95.82,
+            "impressions": 24097,
+            "clicks": 774
           }
         },
         {
@@ -763,9 +763,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 472.55,
-            "impressions": 91827,
-            "clicks": 4153
+            "spend": 670.11,
+            "impressions": 127580,
+            "clicks": 5324
           }
         },
         {
@@ -775,9 +775,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 150.63,
-            "impressions": 17900,
-            "clicks": 1889
+            "spend": 258.43,
+            "impressions": 29404,
+            "clicks": 2791
           }
         },
         {
@@ -787,9 +787,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 6.77,
-            "impressions": 731,
-            "clicks": 50
+            "spend": 9.12,
+            "impressions": 1046,
+            "clicks": 63
           }
         },
         {
@@ -799,9 +799,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 50.93,
-            "impressions": 5671,
-            "clicks": 393
+            "spend": 66.96,
+            "impressions": 7947,
+            "clicks": 484
           }
         },
         {
@@ -811,9 +811,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 827.04,
-            "impressions": 108063,
-            "clicks": 9878
+            "spend": 1501.1,
+            "impressions": 192960,
+            "clicks": 14343
           }
         }
       ]
@@ -828,11 +828,11 @@
       "start_time": "2026-11-24T00:00:00-0700",
       "stop_time": "2026-12-31T23:59:00-0700",
       "insights": {
-        "spend": 1512.8,
-        "impressions": 80762,
-        "reach": 68091,
-        "clicks": 5879,
-        "ctr": 7.28
+        "spend": 2911.27,
+        "impressions": 143660,
+        "reach": 115053,
+        "clicks": 10635,
+        "ctr": 7.4
       },
       "ads": [
         {
@@ -842,9 +842,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1492.98,
-            "impressions": 79617,
-            "clicks": 5764
+            "spend": 2837.27,
+            "impressions": 140599,
+            "clicks": 10341
           }
         },
         {
@@ -854,9 +854,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 19.82,
-            "impressions": 1145,
-            "clicks": 115
+            "spend": 74.0,
+            "impressions": 3061,
+            "clicks": 294
           }
         },
         {
@@ -919,13 +919,25 @@
       "start_time": "2026-11-20T00:00:00-0700",
       "stop_time": "2026-12-18T23:59:00-0700",
       "insights": {
-        "spend": 831.08,
-        "impressions": 43254,
-        "reach": 19323,
-        "clicks": 3955,
-        "ctr": 9.14
+        "spend": 1212.52,
+        "impressions": 62750,
+        "reach": 23242,
+        "clicks": 6147,
+        "ctr": 9.8
       },
       "ads": [
+        {
+          "id": "120249885962700752",
+          "name": "shop-msd – warm [shop-holiday]",
+          "plan_ad": "shop-msd",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 273.75,
+            "impressions": 14401,
+            "clicks": 1813
+          }
+        },
         {
           "id": "120249885961970752",
           "name": "shop-lifestyle – warm [shop-holiday]",
@@ -933,9 +945,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 288.68,
-            "impressions": 15328,
-            "clicks": 1893
+            "spend": 323.19,
+            "impressions": 16870,
+            "clicks": 2083
           }
         },
         {
@@ -945,9 +957,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 186.55,
-            "impressions": 9174,
-            "clicks": 435
+            "spend": 216.34,
+            "impressions": 10626,
+            "clicks": 478
           }
         },
         {
@@ -957,9 +969,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 263.02,
-            "impressions": 14133,
-            "clicks": 1469
+            "spend": 290.07,
+            "impressions": 15414,
+            "clicks": 1586
           }
         },
         {
@@ -969,21 +981,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 92.83,
-            "impressions": 4619,
-            "clicks": 158
-          }
-        },
-        {
-          "id": "120249885962700752",
-          "name": "shop-msd – warm [shop-holiday]",
-          "plan_ad": "shop-msd",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 0.0,
-            "impressions": 0,
-            "clicks": 0
+            "spend": 109.17,
+            "impressions": 5439,
+            "clicks": 187
           }
         },
         {
@@ -1010,11 +1010,11 @@
       "start_time": "2026-11-18T00:00:00-0700",
       "stop_time": "2026-12-23T23:59:00-0700",
       "insights": {
-        "spend": 727.15,
-        "impressions": 142912,
-        "reach": 33242,
-        "clicks": 2706,
-        "ctr": 1.89
+        "spend": 957.7,
+        "impressions": 202899,
+        "reach": 36690,
+        "clicks": 3283,
+        "ctr": 1.62
       },
       "ads": [
         {
@@ -1024,9 +1024,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 727.15,
-            "impressions": 142912,
-            "clicks": 2706
+            "spend": 957.7,
+            "impressions": 202899,
+            "clicks": 3283
           }
         }
       ]
@@ -1041,11 +1041,11 @@
       "start_time": "2026-11-10T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 859.49,
-        "impressions": 103017,
-        "reach": 29228,
-        "clicks": 4296,
-        "ctr": 4.17
+        "spend": 1025.27,
+        "impressions": 119160,
+        "reach": 33793,
+        "clicks": 4881,
+        "ctr": 4.1
       },
       "ads": [
         {
@@ -1055,9 +1055,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 363.68,
-            "impressions": 41151,
-            "clicks": 1655
+            "spend": 427.26,
+            "impressions": 47240,
+            "clicks": 1850
           }
         },
         {
@@ -1067,9 +1067,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 476.63,
-            "impressions": 60317,
-            "clicks": 2476
+            "spend": 578.83,
+            "impressions": 70371,
+            "clicks": 2866
           }
         },
         {
@@ -1108,11 +1108,11 @@
       "start_time": "2026-11-04T12:00:00-0700",
       "stop_time": "2026-12-22T23:59:00-0700",
       "insights": {
-        "spend": 243.08,
-        "impressions": 16895,
-        "reach": 6806,
-        "clicks": 2065,
-        "ctr": 12.22
+        "spend": 283.73,
+        "impressions": 19146,
+        "reach": 7458,
+        "clicks": 2281,
+        "ctr": 11.91
       },
       "ads": [
         {
@@ -1122,9 +1122,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 191.82,
-            "impressions": 12763,
-            "clicks": 1357
+            "spend": 232.47,
+            "impressions": 15014,
+            "clicks": 1573
           }
         },
         {
@@ -1151,11 +1151,11 @@
       "start_time": "2026-11-04T12:00:00-0700",
       "stop_time": "2026-12-19T23:59:00-0700",
       "insights": {
-        "spend": 1530.71,
-        "impressions": 141439,
-        "reach": 59691,
-        "clicks": 10596,
-        "ctr": 7.49
+        "spend": 1769.38,
+        "impressions": 160707,
+        "reach": 64210,
+        "clicks": 11842,
+        "ctr": 7.37
       },
       "ads": [
         {
@@ -1165,9 +1165,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.57,
-            "impressions": 92,
-            "clicks": 4
+            "spend": 0.89,
+            "impressions": 124,
+            "clicks": 6
           }
         },
         {
@@ -1177,9 +1177,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 7.25,
-            "impressions": 898,
-            "clicks": 50
+            "spend": 10.42,
+            "impressions": 1146,
+            "clicks": 59
           }
         },
         {
@@ -1189,9 +1189,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 9.81,
-            "impressions": 700,
-            "clicks": 50
+            "spend": 11.11,
+            "impressions": 794,
+            "clicks": 55
           }
         },
         {
@@ -1201,9 +1201,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 112.14,
-            "impressions": 7944,
-            "clicks": 626
+            "spend": 131.89,
+            "impressions": 9108,
+            "clicks": 746
           }
         },
         {
@@ -1213,9 +1213,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 206.2,
-            "impressions": 19705,
-            "clicks": 1327
+            "spend": 255.02,
+            "impressions": 24234,
+            "clicks": 1570
           }
         },
         {
@@ -1225,9 +1225,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 831.23,
-            "impressions": 74726,
-            "clicks": 5916
+            "spend": 996.54,
+            "impressions": 87927,
+            "clicks": 6783
           }
         },
         {
@@ -1314,11 +1314,11 @@
       "start_time": "2026-11-04T12:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 2122.82,
-        "impressions": 195284,
-        "reach": 54507,
-        "clicks": 13762,
-        "ctr": 7.05
+        "spend": 2760.23,
+        "impressions": 232150,
+        "reach": 62743,
+        "clicks": 15966,
+        "ctr": 6.88
       },
       "ads": [
         {
@@ -1328,9 +1328,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 159.77,
-            "impressions": 12656,
-            "clicks": 341
+            "spend": 269.55,
+            "impressions": 18117,
+            "clicks": 496
           }
         },
         {
@@ -1340,9 +1340,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 123.6,
-            "impressions": 13008,
-            "clicks": 228
+            "spend": 208.56,
+            "impressions": 18137,
+            "clicks": 379
           }
         },
         {
@@ -1352,9 +1352,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 459.66,
-            "impressions": 36388,
-            "clicks": 3145
+            "spend": 672.56,
+            "impressions": 47749,
+            "clicks": 4134
           }
         },
         {
@@ -1364,9 +1364,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 766.85,
-            "impressions": 82403,
-            "clicks": 4840
+            "spend": 996.7,
+            "impressions": 97329,
+            "clicks": 5750
           }
         },
         {
@@ -1453,11 +1453,11 @@
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 945.72,
-        "impressions": 102415,
-        "reach": 40194,
-        "clicks": 7606,
-        "ctr": 7.43
+        "spend": 1105.73,
+        "impressions": 115661,
+        "reach": 44343,
+        "clicks": 8473,
+        "ctr": 7.33
       },
       "ads": [
         {
@@ -1467,9 +1467,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 12.11,
-            "impressions": 1315,
-            "clicks": 66
+            "spend": 15.59,
+            "impressions": 1593,
+            "clicks": 82
           }
         },
         {
@@ -1479,9 +1479,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 31.75,
-            "impressions": 3202,
-            "clicks": 184
+            "spend": 39.59,
+            "impressions": 3863,
+            "clicks": 215
           }
         },
         {
@@ -1491,9 +1491,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 3.4,
-            "impressions": 357,
-            "clicks": 23
+            "spend": 6.52,
+            "impressions": 697,
+            "clicks": 45
           }
         },
         {
@@ -1503,9 +1503,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 14.15,
-            "impressions": 1990,
-            "clicks": 52
+            "spend": 18.43,
+            "impressions": 2511,
+            "clicks": 64
           }
         },
         {
@@ -1515,9 +1515,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 676.76,
-            "impressions": 73407,
-            "clicks": 5725
+            "spend": 818.08,
+            "impressions": 84855,
+            "clicks": 6511
           }
         },
         {
@@ -1592,10 +1592,10 @@
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 689.73,
-        "impressions": 89916,
-        "reach": 22189,
-        "clicks": 99,
+        "spend": 771.47,
+        "impressions": 97015,
+        "reach": 22875,
+        "clicks": 102,
         "ctr": 0.11
       },
       "ads": [
@@ -1606,8 +1606,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 23.55,
-            "impressions": 3679,
+            "spend": 44.12,
+            "impressions": 5071,
             "clicks": 6
           }
         },
@@ -1618,9 +1618,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 319.23,
-            "impressions": 36017,
-            "clicks": 18
+            "spend": 380.4,
+            "impressions": 41724,
+            "clicks": 21
           }
         },
         {
@@ -1743,11 +1743,11 @@
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 601.03,
-        "impressions": 216069,
-        "reach": 78795,
-        "clicks": 2544,
-        "ctr": 1.18
+        "spend": 680.81,
+        "impressions": 239220,
+        "reach": 81697,
+        "clicks": 2759,
+        "ctr": 1.15
       },
       "ads": [
         {
@@ -1757,9 +1757,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 437.88,
-            "impressions": 150468,
-            "clicks": 1730
+            "spend": 517.66,
+            "impressions": 173619,
+            "clicks": 1945
           }
         },
         {
@@ -1786,11 +1786,11 @@
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-10T23:59:00-0700",
       "insights": {
-        "spend": 3381.1,
-        "impressions": 437354,
-        "reach": 143230,
-        "clicks": 27886,
-        "ctr": 6.38
+        "spend": 3856.52,
+        "impressions": 532020,
+        "reach": 153735,
+        "clicks": 29867,
+        "ctr": 5.61
       },
       "ads": [
         {
@@ -1800,9 +1800,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2.23,
-            "impressions": 395,
-            "clicks": 10
+            "spend": 5.27,
+            "impressions": 691,
+            "clicks": 22
           }
         },
         {
@@ -1812,9 +1812,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 38.42,
-            "impressions": 4815,
-            "clicks": 182
+            "spend": 58.87,
+            "impressions": 6066,
+            "clicks": 224
           }
         },
         {
@@ -1824,9 +1824,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 17.17,
-            "impressions": 1363,
-            "clicks": 115
+            "spend": 17.99,
+            "impressions": 1440,
+            "clicks": 120
           }
         },
         {
@@ -1836,9 +1836,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 332.25,
-            "impressions": 38558,
-            "clicks": 2553
+            "spend": 349.52,
+            "impressions": 44472,
+            "clicks": 2651
           }
         },
         {
@@ -1848,9 +1848,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 35.13,
-            "impressions": 3770,
-            "clicks": 194
+            "spend": 54.26,
+            "impressions": 6592,
+            "clicks": 306
           }
         },
         {
@@ -1860,9 +1860,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1335.29,
-            "impressions": 225877,
-            "clicks": 10887
+            "spend": 1672.98,
+            "impressions": 305231,
+            "clicks": 12312
           }
         },
         {
@@ -1872,9 +1872,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1.26,
-            "impressions": 131,
-            "clicks": 8
+            "spend": 1.56,
+            "impressions": 200,
+            "clicks": 10
           }
         },
         {
@@ -1884,9 +1884,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 744.03,
-            "impressions": 64133,
-            "clicks": 4232
+            "spend": 820.75,
+            "impressions": 69016,
+            "clicks": 4517
           }
         },
         {
@@ -1997,11 +1997,11 @@
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 450.62,
-        "impressions": 127571,
-        "reach": 46320,
-        "clicks": 544,
-        "ctr": 0.43
+        "spend": 509.04,
+        "impressions": 141230,
+        "reach": 48576,
+        "clicks": 591,
+        "ctr": 0.42
       },
       "ads": [
         {
@@ -2011,9 +2011,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 330.47,
-            "impressions": 89874,
-            "clicks": 355
+            "spend": 388.89,
+            "impressions": 103533,
+            "clicks": 402
           }
         },
         {
@@ -2040,11 +2040,11 @@
       "start_time": "2026-11-05T00:00:00-0700",
       "stop_time": "2026-12-15T23:59:00-0700",
       "insights": {
-        "spend": 940.15,
-        "impressions": 73099,
-        "reach": 32845,
-        "clicks": 3987,
-        "ctr": 5.45
+        "spend": 1085.34,
+        "impressions": 84728,
+        "reach": 36036,
+        "clicks": 4440,
+        "ctr": 5.24
       },
       "ads": [
         {
@@ -2054,9 +2054,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 60.43,
-            "impressions": 4986,
-            "clicks": 234
+            "spend": 80.06,
+            "impressions": 6582,
+            "clicks": 279
           }
         },
         {
@@ -2066,9 +2066,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 657.08,
-            "impressions": 47548,
-            "clicks": 2440
+            "spend": 782.61,
+            "impressions": 57576,
+            "clicks": 2848
           }
         },
         {
@@ -2107,11 +2107,11 @@
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 1976.15,
-        "impressions": 202110,
-        "reach": 54528,
-        "clicks": 12699,
-        "ctr": 6.28
+        "spend": 2573.12,
+        "impressions": 245803,
+        "reach": 62414,
+        "clicks": 15029,
+        "ctr": 6.11
       },
       "ads": [
         {
@@ -2121,9 +2121,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 407.64,
-            "impressions": 46410,
-            "clicks": 2389
+            "spend": 598.14,
+            "impressions": 61578,
+            "clicks": 3394
           }
         },
         {
@@ -2133,9 +2133,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 59.13,
-            "impressions": 5453,
-            "clicks": 264
+            "spend": 128.86,
+            "impressions": 10523,
+            "clicks": 552
           }
         },
         {
@@ -2145,9 +2145,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 291.1,
-            "impressions": 33644,
-            "clicks": 1145
+            "spend": 415.21,
+            "impressions": 44040,
+            "clicks": 1611
           }
         },
         {
@@ -2157,9 +2157,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 609.33,
-            "impressions": 48484,
-            "clicks": 2569
+            "spend": 821.96,
+            "impressions": 61543,
+            "clicks": 3140
           }
         },
         {
