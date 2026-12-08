@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-07T14:10:00+00:00",
+  "as_of": "2026-12-08T13:44:00+00:00",
   "source": "meta-ads-mcp",
   "account": {
     "id": "act_1085868274425806",
     "name": "TRPL Meta Credit (US)",
     "currency": "USD",
-    "amount_spent": 55435.88
+    "amount_spent": 58216.32
   },
   "campaigns": [
     {
@@ -18,11 +18,11 @@
       "start_time": "2026-11-25T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 2650.13,
-        "impressions": 202346,
-        "reach": 164529,
-        "clicks": 28929,
-        "ctr": 14.3
+        "spend": 2849.32,
+        "impressions": 222980,
+        "reach": 182594,
+        "clicks": 31689,
+        "ctr": 14.21
       },
       "ads": [
         {
@@ -44,9 +44,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 5.21,
-            "impressions": 957,
-            "clicks": 83
+            "spend": 6.04,
+            "impressions": 1206,
+            "clicks": 93
           }
         },
         {
@@ -57,7 +57,7 @@
           "effective_status": "ACTIVE",
           "insights": {
             "spend": 0.0,
-            "impressions": 17,
+            "impressions": 19,
             "clicks": 0
           }
         },
@@ -69,7 +69,7 @@
           "effective_status": "ACTIVE",
           "insights": {
             "spend": 3.65,
-            "impressions": 302,
+            "impressions": 303,
             "clicks": 10
           }
         },
@@ -80,9 +80,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 26.56,
-            "impressions": 3081,
-            "clicks": 254
+            "spend": 30.42,
+            "impressions": 4055,
+            "clicks": 300
           }
         },
         {
@@ -104,9 +104,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 414.74,
-            "impressions": 40244,
-            "clicks": 5028
+            "spend": 445.04,
+            "impressions": 44369,
+            "clicks": 5502
           }
         },
         {
@@ -129,8 +129,8 @@
           "effective_status": "ACTIVE",
           "insights": {
             "spend": 0.05,
-            "impressions": 14,
-            "clicks": 1
+            "impressions": 15,
+            "clicks": 2
           }
         },
         {
@@ -152,9 +152,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2198.65,
-            "impressions": 157533,
-            "clicks": 23535
+            "spend": 2363.44,
+            "impressions": 172892,
+            "clicks": 25774
           }
         },
         {
@@ -164,8 +164,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.39,
-            "impressions": 50,
+            "spend": 0.42,
+            "impressions": 52,
             "clicks": 6
           }
         }
@@ -181,11 +181,11 @@
       "start_time": "2026-11-25T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 2193.17,
-        "impressions": 207494,
-        "reach": 146901,
-        "clicks": 17235,
-        "ctr": 8.31
+        "spend": 2353.51,
+        "impressions": 222798,
+        "reach": 155280,
+        "clicks": 18618,
+        "ctr": 8.36
       },
       "ads": [
         {
@@ -195,9 +195,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1064.19,
-            "impressions": 86871,
-            "clicks": 8410
+            "spend": 1183.3,
+            "impressions": 96418,
+            "clicks": 9391
           }
         },
         {
@@ -207,9 +207,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 23.9,
-            "impressions": 3393,
-            "clicks": 147
+            "spend": 24.8,
+            "impressions": 3583,
+            "clicks": 157
           }
         },
         {
@@ -219,9 +219,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 160.22,
-            "impressions": 17331,
-            "clicks": 1534
+            "spend": 175.44,
+            "impressions": 18898,
+            "clicks": 1677
           }
         },
         {
@@ -231,9 +231,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 585.57,
-            "impressions": 58171,
-            "clicks": 4069
+            "spend": 601.31,
+            "impressions": 60593,
+            "clicks": 4212
           }
         },
         {
@@ -243,9 +243,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 350.57,
-            "impressions": 40101,
-            "clicks": 3015
+            "spend": 359.96,
+            "impressions": 41629,
+            "clicks": 3118
           }
         },
         {
@@ -255,9 +255,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 8.43,
-            "impressions": 1598,
-            "clicks": 59
+            "spend": 8.7,
+            "impressions": 1677,
+            "clicks": 63
           }
         }
       ]
@@ -272,11 +272,11 @@
       "start_time": "2026-11-24T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 3809.02,
-        "impressions": 256238,
-        "reach": 80865,
-        "clicks": 17159,
-        "ctr": 6.7
+        "spend": 4115.88,
+        "impressions": 276159,
+        "reach": 87085,
+        "clicks": 18550,
+        "ctr": 6.72
       },
       "ads": [
         {
@@ -286,9 +286,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 566.39,
-            "impressions": 31874,
-            "clicks": 2171
+            "spend": 599.82,
+            "impressions": 34217,
+            "clicks": 2334
           }
         },
         {
@@ -298,9 +298,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 114.62,
-            "impressions": 7547,
-            "clicks": 379
+            "spend": 122.34,
+            "impressions": 8165,
+            "clicks": 413
           }
         },
         {
@@ -310,9 +310,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 350.76,
-            "impressions": 20132,
-            "clicks": 1752
+            "spend": 408.6,
+            "impressions": 21869,
+            "clicks": 1942
           }
         },
         {
@@ -322,9 +322,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 218.14,
-            "impressions": 16186,
-            "clicks": 1082
+            "spend": 252.09,
+            "impressions": 17442,
+            "clicks": 1191
           }
         },
         {
@@ -334,9 +334,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 65.2,
-            "impressions": 5483,
-            "clicks": 249
+            "spend": 69.16,
+            "impressions": 5874,
+            "clicks": 260
           }
         },
         {
@@ -346,9 +346,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 276.83,
-            "impressions": 24959,
-            "clicks": 1761
+            "spend": 314.02,
+            "impressions": 27316,
+            "clicks": 1938
           }
         },
         {
@@ -358,9 +358,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 117.2,
-            "impressions": 5877,
-            "clicks": 539
+            "spend": 134.16,
+            "impressions": 6830,
+            "clicks": 626
           }
         },
         {
@@ -370,9 +370,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 874.99,
-            "impressions": 54125,
-            "clicks": 3821
+            "spend": 922.61,
+            "impressions": 57178,
+            "clicks": 4077
           }
         },
         {
@@ -382,9 +382,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 107.36,
-            "impressions": 5397,
-            "clicks": 400
+            "spend": 111.33,
+            "impressions": 5680,
+            "clicks": 416
           }
         },
         {
@@ -394,9 +394,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 205.89,
-            "impressions": 12799,
-            "clicks": 948
+            "spend": 217.38,
+            "impressions": 13746,
+            "clicks": 1023
           }
         },
         {
@@ -406,9 +406,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 703.44,
-            "impressions": 51016,
-            "clicks": 3062
+            "spend": 744.55,
+            "impressions": 55382,
+            "clicks": 3280
           }
         },
         {
@@ -418,9 +418,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 207.45,
-            "impressions": 20791,
-            "clicks": 990
+            "spend": 220.45,
+            "impressions": 22520,
+            "clicks": 1052
           }
         }
       ]
@@ -435,11 +435,11 @@
       "start_time": "2026-11-25T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 3734.53,
-        "impressions": 317923,
-        "reach": 224350,
-        "clicks": 40797,
-        "ctr": 12.83
+        "spend": 4019.26,
+        "impressions": 349698,
+        "reach": 242336,
+        "clicks": 44372,
+        "ctr": 12.69
       },
       "ads": [
         {
@@ -461,9 +461,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1725.91,
-            "impressions": 157256,
-            "clicks": 19686
+            "spend": 1870.3,
+            "impressions": 174282,
+            "clicks": 21618
           }
         },
         {
@@ -473,9 +473,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1501.13,
-            "impressions": 112981,
-            "clicks": 15785
+            "spend": 1575.16,
+            "impressions": 119536,
+            "clicks": 16619
           }
         },
         {
@@ -485,9 +485,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 272.22,
-            "impressions": 20674,
-            "clicks": 2721
+            "spend": 297.46,
+            "impressions": 23088,
+            "clicks": 2994
           }
         },
         {
@@ -497,9 +497,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 67.57,
-            "impressions": 6656,
-            "clicks": 732
+            "spend": 89.08,
+            "impressions": 9207,
+            "clicks": 1007
           }
         },
         {
@@ -509,8 +509,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 0.45,
-            "impressions": 57,
+            "spend": 0.47,
+            "impressions": 60,
             "clicks": 8
           }
         },
@@ -521,9 +521,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 62.98,
-            "impressions": 5820,
-            "clicks": 596
+            "spend": 69.66,
+            "impressions": 6586,
+            "clicks": 674
           }
         },
         {
@@ -533,9 +533,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 99.32,
-            "impressions": 13843,
-            "clicks": 1225
+            "spend": 112.78,
+            "impressions": 16373,
+            "clicks": 1419
           }
         },
         {
@@ -557,9 +557,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 3.66,
-            "impressions": 465,
-            "clicks": 26
+            "spend": 3.68,
+            "impressions": 470,
+            "clicks": 28
           }
         }
       ]
@@ -568,17 +568,17 @@
       "id": "120250094355220752",
       "name": "EVENTS: Christmas at the Elkhorn [evt-christmas]",
       "status": "ACTIVE",
-      "effective_status": "ACTIVE",
+      "effective_status": "IN_PROCESS",
       "objective": "OUTCOME_SALES",
-      "daily_budget": 35000,
+      "daily_budget": 29750,
       "start_time": "2026-11-21T23:16:28-0700",
       "stop_time": "2026-12-23T23:59:00-0700",
       "insights": {
-        "spend": 5369.05,
-        "impressions": 802571,
-        "reach": 355286,
-        "clicks": 45313,
-        "ctr": 5.65
+        "spend": 5691.75,
+        "impressions": 875295,
+        "reach": 372712,
+        "clicks": 47936,
+        "ctr": 5.48
       },
       "ads": [
         {
@@ -588,9 +588,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 200.45,
-            "impressions": 25090,
-            "clicks": 2313
+            "spend": 207.81,
+            "impressions": 26427,
+            "clicks": 2404
           }
         },
         {
@@ -600,9 +600,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 3.32,
-            "impressions": 979,
-            "clicks": 28
+            "spend": 3.56,
+            "impressions": 1370,
+            "clicks": 30
           }
         },
         {
@@ -612,9 +612,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 4.2,
-            "impressions": 646,
-            "clicks": 41
+            "spend": 4.44,
+            "impressions": 718,
+            "clicks": 43
           }
         },
         {
@@ -624,8 +624,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1.7,
-            "impressions": 291,
+            "spend": 1.79,
+            "impressions": 315,
             "clicks": 17
           }
         },
@@ -636,9 +636,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2.98,
-            "impressions": 859,
-            "clicks": 27
+            "spend": 3.45,
+            "impressions": 1016,
+            "clicks": 38
           }
         },
         {
@@ -648,9 +648,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2.53,
-            "impressions": 415,
-            "clicks": 32
+            "spend": 2.59,
+            "impressions": 430,
+            "clicks": 33
           }
         },
         {
@@ -660,9 +660,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 518.02,
-            "impressions": 66186,
-            "clicks": 4137
+            "spend": 550.83,
+            "impressions": 72237,
+            "clicks": 4413
           }
         },
         {
@@ -672,9 +672,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 12.65,
-            "impressions": 48295,
-            "clicks": 120
+            "spend": 16.19,
+            "impressions": 65739,
+            "clicks": 144
           }
         },
         {
@@ -684,9 +684,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 139.86,
-            "impressions": 38134,
-            "clicks": 1063
+            "spend": 146.89,
+            "impressions": 40338,
+            "clicks": 1136
           }
         },
         {
@@ -696,9 +696,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1529.87,
-            "impressions": 239895,
-            "clicks": 10468
+            "spend": 1622.54,
+            "impressions": 256262,
+            "clicks": 11134
           }
         },
         {
@@ -708,9 +708,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 373.72,
-            "impressions": 43931,
-            "clicks": 3984
+            "spend": 390.17,
+            "impressions": 46159,
+            "clicks": 4141
           }
         },
         {
@@ -720,9 +720,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 11.48,
-            "impressions": 1392,
-            "clicks": 81
+            "spend": 11.83,
+            "impressions": 1469,
+            "clicks": 85
           }
         },
         {
@@ -732,9 +732,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 98.28,
-            "impressions": 11414,
-            "clicks": 634
+            "spend": 102.14,
+            "impressions": 11957,
+            "clicks": 664
           }
         },
         {
@@ -744,9 +744,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2469.18,
-            "impressions": 324898,
-            "clicks": 22361
+            "spend": 2629.17,
+            "impressions": 351146,
+            "clicks": 23668
           }
         }
       ]
@@ -761,11 +761,11 @@
       "start_time": "2026-11-24T00:00:00-0700",
       "stop_time": "2026-12-31T23:59:00-0700",
       "insights": {
-        "spend": 6079.54,
-        "impressions": 508990,
-        "reach": 302394,
-        "clicks": 19150,
-        "ctr": 3.76
+        "spend": 6521.15,
+        "impressions": 571037,
+        "reach": 330973,
+        "clicks": 20161,
+        "ctr": 3.53
       },
       "ads": [
         {
@@ -775,9 +775,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2245.53,
-            "impressions": 320205,
-            "clicks": 5210
+            "spend": 2679.91,
+            "impressions": 381845,
+            "clicks": 6205
           }
         },
         {
@@ -787,9 +787,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 34.54,
-            "impressions": 3051,
-            "clicks": 159
+            "spend": 43.69,
+            "impressions": 3796,
+            "clicks": 181
           }
         },
         {
@@ -852,11 +852,11 @@
       "start_time": "2026-11-20T00:00:00-0700",
       "stop_time": "2026-12-18T23:59:00-0700",
       "insights": {
-        "spend": 2158.67,
-        "impressions": 113278,
-        "reach": 37224,
-        "clicks": 9409,
-        "ctr": 8.31
+        "spend": 2299.61,
+        "impressions": 122511,
+        "reach": 39041,
+        "clicks": 9896,
+        "ctr": 8.08
       },
       "ads": [
         {
@@ -866,9 +866,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 676.66,
-            "impressions": 35874,
-            "clicks": 3718
+            "spend": 718.16,
+            "impressions": 38598,
+            "clicks": 3929
           }
         },
         {
@@ -878,9 +878,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 495.7,
-            "impressions": 26278,
-            "clicks": 969
+            "spend": 549.33,
+            "impressions": 30123,
+            "clicks": 1067
           }
         },
         {
@@ -890,9 +890,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 521.01,
-            "impressions": 26259,
-            "clicks": 2577
+            "spend": 551.23,
+            "impressions": 27725,
+            "clicks": 2726
           }
         },
         {
@@ -902,9 +902,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 191.26,
-            "impressions": 10439,
-            "clicks": 330
+            "spend": 206.99,
+            "impressions": 11649,
+            "clicks": 361
           }
         },
         {
@@ -934,6 +934,37 @@
       ]
     },
     {
+      "id": "120249885934430752",
+      "name": "EVENTS: The Library at Christmas [evt-holiday]",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_TRAFFIC",
+      "daily_budget": 4376,
+      "start_time": "2026-11-18T00:00:00-0700",
+      "stop_time": "2026-12-23T23:59:00-0700",
+      "insights": {
+        "spend": 1458.01,
+        "impressions": 345968,
+        "reach": 47651,
+        "clicks": 4717,
+        "ctr": 1.36
+      },
+      "ads": [
+        {
+          "id": "120249885956540752",
+          "name": "evt-holiday-decor – regional [evt-holiday]",
+          "plan_ad": "evt-holiday-decor",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 1458.01,
+            "impressions": 345968,
+            "clicks": 4717
+          }
+        }
+      ]
+    },
+    {
       "id": "120249821463420752",
       "name": "RETARGETING: Bring them back [rt-allyear]",
       "status": "ACTIVE",
@@ -943,11 +974,11 @@
       "start_time": "2026-11-10T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 1405.65,
-        "impressions": 165834,
-        "reach": 45946,
-        "clicks": 6541,
-        "ctr": 3.94
+        "spend": 1479.77,
+        "impressions": 174943,
+        "reach": 47965,
+        "clicks": 6881,
+        "ctr": 3.93
       },
       "ads": [
         {
@@ -957,9 +988,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 522.24,
-            "impressions": 58942,
-            "clicks": 2197
+            "spend": 545.0,
+            "impressions": 61235,
+            "clicks": 2293
           }
         },
         {
@@ -969,9 +1000,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 864.02,
-            "impressions": 105306,
-            "clicks": 4177
+            "spend": 915.59,
+            "impressions": 112159,
+            "clicks": 4423
           }
         },
         {
@@ -1010,11 +1041,11 @@
       "start_time": "2026-11-04T12:00:00-0700",
       "stop_time": "2026-12-22T23:59:00-0700",
       "insights": {
-        "spend": 375.34,
-        "impressions": 25184,
-        "reach": 8976,
-        "clicks": 2803,
-        "ctr": 11.13
+        "spend": 387.63,
+        "impressions": 26293,
+        "reach": 9322,
+        "clicks": 2898,
+        "ctr": 11.02
       },
       "ads": [
         {
@@ -1024,9 +1055,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 324.06,
-            "impressions": 21050,
-            "clicks": 2095
+            "spend": 336.47,
+            "impressions": 22169,
+            "clicks": 2190
           }
         },
         {
@@ -1047,17 +1078,17 @@
       "id": "120249806297350752",
       "name": "EVENTS: Elkhorn Evenings and Santa (Dec. 10, 17, 19) [evt-elkhorn]",
       "status": "ACTIVE",
-      "effective_status": "ACTIVE",
+      "effective_status": "IN_PROCESS",
       "objective": "OUTCOME_SALES",
-      "daily_budget": 6945,
+      "daily_budget": 5209,
       "start_time": "2026-11-04T12:00:00-0700",
       "stop_time": "2026-12-19T23:59:00-0700",
       "insights": {
-        "spend": 2236.84,
-        "impressions": 202720,
-        "reach": 72045,
-        "clicks": 14466,
-        "ctr": 7.14
+        "spend": 2312.49,
+        "impressions": 213016,
+        "reach": 74141,
+        "clicks": 14974,
+        "ctr": 7.03
       },
       "ads": [
         {
@@ -1067,8 +1098,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1.18,
-            "impressions": 161,
+            "spend": 1.2,
+            "impressions": 167,
             "clicks": 9
           }
         },
@@ -1079,9 +1110,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 12.54,
-            "impressions": 1355,
-            "clicks": 64
+            "spend": 13.47,
+            "impressions": 1492,
+            "clicks": 66
           }
         },
         {
@@ -1091,9 +1122,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 19.66,
-            "impressions": 1374,
-            "clicks": 95
+            "spend": 22.56,
+            "impressions": 1596,
+            "clicks": 116
           }
         },
         {
@@ -1103,9 +1134,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 179.34,
-            "impressions": 12105,
-            "clicks": 1004
+            "spend": 188.74,
+            "impressions": 12782,
+            "clicks": 1065
           }
         },
         {
@@ -1115,9 +1146,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 378.98,
-            "impressions": 36692,
-            "clicks": 2302
+            "spend": 397.9,
+            "impressions": 39691,
+            "clicks": 2444
           }
         },
         {
@@ -1127,9 +1158,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1281.49,
-            "impressions": 113647,
-            "clicks": 8369
+            "spend": 1325.11,
+            "impressions": 119914,
+            "clicks": 8651
           }
         },
         {
@@ -1207,433 +1238,19 @@
       ]
     },
     {
-      "id": "120249783431660752",
-      "name": "DESTINATION: Travelers already nearby (I-94, Black Hills, gateway towns) [dest-nearby]",
-      "status": "ACTIVE",
-      "effective_status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "daily_budget": 6343,
-      "start_time": "2026-11-04T00:00:00-0700",
-      "stop_time": "2027-01-19T23:59:00-0700",
-      "insights": {
-        "spend": 1493.15,
-        "impressions": 153715,
-        "reach": 53719,
-        "clicks": 10962,
-        "ctr": 7.13
-      },
-      "ads": [
-        {
-          "id": "120249909471080752",
-          "name": "near-blackhills – blackhills [dest-nearby] (sized)",
-          "plan_ad": "near-blackhills",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 23.5,
-            "impressions": 2414,
-            "clicks": 129
-          }
-        },
-        {
-          "id": "120249909470300752",
-          "name": "near-blackhills-carousel – blackhills [dest-nearby] (sized)",
-          "plan_ad": "near-blackhills-carousel",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 51.42,
-            "impressions": 5103,
-            "clicks": 258
-          }
-        },
-        {
-          "id": "120249909469410752",
-          "name": "near-gateway – gateway [dest-nearby] (sized)",
-          "plan_ad": "near-gateway",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 15.93,
-            "impressions": 1971,
-            "clicks": 95
-          }
-        },
-        {
-          "id": "120249909468850752",
-          "name": "near-i94-carousel – i94 [dest-nearby] (sized)",
-          "plan_ad": "near-i94-carousel",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 31.98,
-            "impressions": 4510,
-            "clicks": 112
-          }
-        },
-        {
-          "id": "120249909405180752",
-          "name": "near-i94 – i94 [dest-nearby] (sized)",
-          "plan_ad": "near-i94",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 1162.68,
-            "impressions": 117560,
-            "clicks": 8811
-          }
-        },
-        {
-          "id": "120249783610440752",
-          "name": "near-blackhills – blackhills [dest-nearby]",
-          "plan_ad": "near-blackhills",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 0.65,
-            "impressions": 65,
-            "clicks": 3
-          }
-        },
-        {
-          "id": "120249783609440752",
-          "name": "near-blackhills-carousel – blackhills [dest-nearby]",
-          "plan_ad": "near-blackhills-carousel",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 19.34,
-            "impressions": 1727,
-            "clicks": 96
-          }
-        },
-        {
-          "id": "120249783608890752",
-          "name": "near-gateway – gateway [dest-nearby]",
-          "plan_ad": "near-gateway",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 29.13,
-            "impressions": 2678,
-            "clicks": 196
-          }
-        },
-        {
-          "id": "120249783606120752",
-          "name": "near-i94-carousel – i94 [dest-nearby]",
-          "plan_ad": "near-i94-carousel",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 19.57,
-            "impressions": 1934,
-            "clicks": 97
-          }
-        },
-        {
-          "id": "120249783607110752",
-          "name": "near-i94 – i94 [dest-nearby]",
-          "plan_ad": "near-i94",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 138.83,
-            "impressions": 15738,
-            "clicks": 1164
-          }
-        }
-      ]
-    },
-    {
-      "id": "120249783430560752",
-      "name": "EVENTS: Free final hour [evt-ffh]",
-      "status": "ACTIVE",
-      "effective_status": "ACTIVE",
-      "objective": "OUTCOME_AWARENESS",
-      "daily_budget": 2597,
-      "start_time": "2026-11-04T00:00:00-0700",
-      "stop_time": "2027-01-19T23:59:00-0700",
-      "insights": {
-        "spend": 863.21,
-        "impressions": 300213,
-        "reach": 91288,
-        "clicks": 3330,
-        "ctr": 1.11
-      },
-      "ads": [
-        {
-          "id": "120249909401760752",
-          "name": "evt-ffh-local – local [evt-ffh] (sized)",
-          "plan_ad": "evt-ffh-local",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 700.02,
-            "impressions": 234598,
-            "clicks": 2516
-          }
-        },
-        {
-          "id": "120249783601510752",
-          "name": "evt-ffh-local – local [evt-ffh]",
-          "plan_ad": "evt-ffh-local",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 163.15,
-            "impressions": 65601,
-            "clicks": 814
-          }
-        }
-      ]
-    },
-    {
-      "id": "120249783428240752",
-      "name": "SALT+SCORIA: Lunch at the Library [ss-cafe]",
-      "status": "ACTIVE",
-      "effective_status": "ACTIVE",
-      "objective": "OUTCOME_AWARENESS",
-      "daily_budget": 1948,
-      "start_time": "2026-11-04T00:00:00-0700",
-      "stop_time": "2027-01-19T23:59:00-0700",
-      "insights": {
-        "spend": 646.58,
-        "impressions": 177176,
-        "reach": 56357,
-        "clicks": 696,
-        "ctr": 0.39
-      },
-      "ads": [
-        {
-          "id": "120249909458530752",
-          "name": "ss-cafe-chili – nearby [ss-cafe] (sized)",
-          "plan_ad": "ss-cafe-chili",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 526.36,
-            "impressions": 139465,
-            "clicks": 507
-          }
-        },
-        {
-          "id": "120249783582220752",
-          "name": "ss-cafe-chili – nearby [ss-cafe]",
-          "plan_ad": "ss-cafe-chili",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 120.15,
-            "impressions": 37697,
-            "clicks": 189
-          }
-        }
-      ]
-    },
-    {
-      "id": "120249783427880752",
-      "name": "SALT+SCORIA: Private dinners and holiday gatherings [ss-private]",
-      "status": "ACTIVE",
-      "effective_status": "ACTIVE",
-      "objective": "OUTCOME_LEADS",
-      "daily_budget": 4269,
-      "start_time": "2026-11-05T00:00:00-0700",
-      "stop_time": "2026-12-15T23:59:00-0700",
-      "insights": {
-        "spend": 1378.9,
-        "impressions": 105527,
-        "reach": 41174,
-        "clicks": 5329,
-        "ctr": 5.05
-      },
-      "ads": [
-        {
-          "id": "120249909457810752",
-          "name": "ss-private-carousel – regional [ss-private] (sized)",
-          "plan_ad": "ss-private-carousel",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 94.97,
-            "impressions": 7895,
-            "clicks": 319
-          }
-        },
-        {
-          "id": "120249909402890752",
-          "name": "ss-private-dinner – regional [ss-private] (sized)",
-          "plan_ad": "ss-private-dinner",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 1061.22,
-            "impressions": 77059,
-            "clicks": 3697
-          }
-        },
-        {
-          "id": "120249783577080752",
-          "name": "ss-private-carousel – regional [ss-private]",
-          "plan_ad": "ss-private-carousel",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 125.81,
-            "impressions": 9240,
-            "clicks": 604
-          }
-        },
-        {
-          "id": "120249783579400752",
-          "name": "ss-private-dinner – regional [ss-private]",
-          "plan_ad": "ss-private-dinner",
-          "status": "PAUSED",
-          "effective_status": "PAUSED",
-          "insights": {
-            "spend": 96.86,
-            "impressions": 11330,
-            "clicks": 709
-          }
-        }
-      ]
-    },
-    {
-      "id": "120250248846750752",
-      "name": "TICKETS: Spring break and Easter in the Badlands [tix-spring]",
-      "status": "ACTIVE",
-      "effective_status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "daily_budget": 12727,
-      "start_time": "2026-12-29T00:00:00-0700",
-      "stop_time": "2027-01-19T23:59:00-0700",
-      "insights": {
-        "spend": 0.0,
-        "impressions": 0,
-        "reach": 0,
-        "clicks": 0,
-        "ctr": 0.0
-      },
-      "ads": [
-        {
-          "id": "120250248861910752",
-          "name": "spring-see – farther [tix-spring]",
-          "plan_ad": "spring-see",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 0.0,
-            "impressions": 0,
-            "clicks": 0
-          }
-        },
-        {
-          "id": "120250248861890752",
-          "name": "spring-see – drive [tix-spring]",
-          "plan_ad": "spring-see",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 0.0,
-            "impressions": 0,
-            "clicks": 0
-          }
-        },
-        {
-          "id": "120250248861920752",
-          "name": "spring-carousel – drive [tix-spring]",
-          "plan_ad": "spring-carousel",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 0.0,
-            "impressions": 0,
-            "clicks": 0
-          }
-        },
-        {
-          "id": "120250248865060752",
-          "name": "spring-family – farther [tix-spring] (sized)",
-          "plan_ad": "spring-family",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 0.0,
-            "impressions": 0,
-            "clicks": 0
-          }
-        },
-        {
-          "id": "120250248861950752",
-          "name": "spring-carousel – farther [tix-spring]",
-          "plan_ad": "spring-carousel",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 0.0,
-            "impressions": 0,
-            "clicks": 0
-          }
-        },
-        {
-          "id": "120250248865050752",
-          "name": "spring-family – drive [tix-spring] (sized)",
-          "plan_ad": "spring-family",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 0.0,
-            "impressions": 0,
-            "clicks": 0
-          }
-        }
-      ]
-    },
-    {
-      "id": "120249885934430752",
-      "name": "EVENTS: The Library at Christmas [evt-holiday]",
-      "status": "ACTIVE",
-      "effective_status": "IN_PROCESS",
-      "objective": "OUTCOME_TRAFFIC",
-      "daily_budget": 4376,
-      "start_time": "2026-11-18T00:00:00-0700",
-      "stop_time": "2026-12-23T23:59:00-0700",
-      "insights": {
-        "spend": 1412.25,
-        "impressions": 332960,
-        "reach": 46414,
-        "clicks": 4549,
-        "ctr": 1.37
-      },
-      "ads": [
-        {
-          "id": "120249885956540752",
-          "name": "evt-holiday-decor – regional [evt-holiday]",
-          "plan_ad": "evt-holiday-decor",
-          "status": "ACTIVE",
-          "effective_status": "ACTIVE",
-          "insights": {
-            "spend": 1411.8,
-            "impressions": 332941,
-            "clicks": 4549
-          }
-        }
-      ]
-    },
-    {
       "id": "120249806296940752",
       "name": "MEMBERSHIP: Give a year at the Library [mem-gift]",
       "status": "ACTIVE",
-      "effective_status": "IN_PROCESS",
+      "effective_status": "ACTIVE",
       "objective": "OUTCOME_SALES",
       "daily_budget": 10779,
       "start_time": "2026-11-04T12:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 3897.31,
-        "impressions": 297716,
-        "reach": 76800,
-        "clicks": 19705,
+        "spend": 4023.61,
+        "impressions": 302694,
+        "reach": 78258,
+        "clicks": 20031,
         "ctr": 6.62
       },
       "ads": [
@@ -1644,9 +1261,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 467.21,
-            "impressions": 29356,
-            "clicks": 780
+            "spend": 474.11,
+            "impressions": 29856,
+            "clicks": 799
           }
         },
         {
@@ -1656,9 +1273,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 333.05,
-            "impressions": 26746,
-            "clicks": 605
+            "spend": 335.95,
+            "impressions": 27101,
+            "clicks": 612
           }
         },
         {
@@ -1668,9 +1285,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 954.74,
-            "impressions": 63293,
-            "clicks": 5479
+            "spend": 994.15,
+            "impressions": 64966,
+            "clicks": 5619
           }
         },
         {
@@ -1680,9 +1297,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1528.64,
-            "impressions": 127471,
-            "clicks": 7634
+            "spend": 1606.88,
+            "impressions": 129972,
+            "clicks": 7794
           }
         },
         {
@@ -1760,20 +1377,159 @@
       ]
     },
     {
+      "id": "120249783431660752",
+      "name": "DESTINATION: Travelers already nearby (I-94, Black Hills, gateway towns) [dest-nearby]",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "daily_budget": 6343,
+      "start_time": "2026-11-04T00:00:00-0700",
+      "stop_time": "2027-01-19T23:59:00-0700",
+      "insights": {
+        "spend": 1563.8,
+        "impressions": 161090,
+        "reach": 56079,
+        "clicks": 11449,
+        "ctr": 7.11
+      },
+      "ads": [
+        {
+          "id": "120249909471080752",
+          "name": "near-blackhills – blackhills [dest-nearby] (sized)",
+          "plan_ad": "near-blackhills",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 24.96,
+            "impressions": 2618,
+            "clicks": 145
+          }
+        },
+        {
+          "id": "120249909470300752",
+          "name": "near-blackhills-carousel – blackhills [dest-nearby] (sized)",
+          "plan_ad": "near-blackhills-carousel",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 52.27,
+            "impressions": 5186,
+            "clicks": 262
+          }
+        },
+        {
+          "id": "120249909469410752",
+          "name": "near-gateway – gateway [dest-nearby] (sized)",
+          "plan_ad": "near-gateway",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 17.2,
+            "impressions": 2183,
+            "clicks": 99
+          }
+        },
+        {
+          "id": "120249909468850752",
+          "name": "near-i94-carousel – i94 [dest-nearby] (sized)",
+          "plan_ad": "near-i94-carousel",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 35.88,
+            "impressions": 5275,
+            "clicks": 119
+          }
+        },
+        {
+          "id": "120249909405180752",
+          "name": "near-i94 – i94 [dest-nearby] (sized)",
+          "plan_ad": "near-i94",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 1225.97,
+            "impressions": 123686,
+            "clicks": 9268
+          }
+        },
+        {
+          "id": "120249783610440752",
+          "name": "near-blackhills – blackhills [dest-nearby]",
+          "plan_ad": "near-blackhills",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 0.65,
+            "impressions": 65,
+            "clicks": 3
+          }
+        },
+        {
+          "id": "120249783609440752",
+          "name": "near-blackhills-carousel – blackhills [dest-nearby]",
+          "plan_ad": "near-blackhills-carousel",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 19.34,
+            "impressions": 1727,
+            "clicks": 96
+          }
+        },
+        {
+          "id": "120249783608890752",
+          "name": "near-gateway – gateway [dest-nearby]",
+          "plan_ad": "near-gateway",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 29.13,
+            "impressions": 2678,
+            "clicks": 196
+          }
+        },
+        {
+          "id": "120249783606120752",
+          "name": "near-i94-carousel – i94 [dest-nearby]",
+          "plan_ad": "near-i94-carousel",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 19.57,
+            "impressions": 1934,
+            "clicks": 97
+          }
+        },
+        {
+          "id": "120249783607110752",
+          "name": "near-i94 – i94 [dest-nearby]",
+          "plan_ad": "near-i94",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 138.83,
+            "impressions": 15738,
+            "clicks": 1164
+          }
+        }
+      ]
+    },
+    {
       "id": "120249783431060752",
       "name": "BRAND: Step into the story (video) [brand-video]",
       "status": "ACTIVE",
-      "effective_status": "IN_PROCESS",
+      "effective_status": "ACTIVE",
       "objective": "OUTCOME_ENGAGEMENT",
       "daily_budget": 1507,
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 928.23,
-        "impressions": 113018,
-        "reach": 24396,
-        "clicks": 108,
-        "ctr": 0.0956
+        "spend": 942.7,
+        "impressions": 114595,
+        "reach": 24720,
+        "clicks": 110,
+        "ctr": 0.096
       },
       "ads": [
         {
@@ -1783,9 +1539,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 73.88,
-            "impressions": 7313,
-            "clicks": 6
+            "spend": 77.34,
+            "impressions": 7686,
+            "clicks": 8
           }
         },
         {
@@ -1795,8 +1551,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 507.34,
-            "impressions": 55474,
+            "spend": 518.39,
+            "impressions": 56681,
             "clicks": 27
           }
         },
@@ -1820,7 +1576,7 @@
           "effective_status": "ACTIVE",
           "insights": {
             "spend": 3.13,
-            "impressions": 337,
+            "impressions": 338,
             "clicks": 1
           }
         },
@@ -1911,20 +1667,63 @@
       ]
     },
     {
+      "id": "120249783430560752",
+      "name": "EVENTS: Free final hour [evt-ffh]",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_AWARENESS",
+      "daily_budget": 2597,
+      "start_time": "2026-11-04T00:00:00-0700",
+      "stop_time": "2027-01-19T23:59:00-0700",
+      "insights": {
+        "spend": 888.18,
+        "impressions": 309051,
+        "reach": 92774,
+        "clicks": 3407,
+        "ctr": 1.1
+      },
+      "ads": [
+        {
+          "id": "120249909401760752",
+          "name": "evt-ffh-local – local [evt-ffh] (sized)",
+          "plan_ad": "evt-ffh-local",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 725.08,
+            "impressions": 243466,
+            "clicks": 2593
+          }
+        },
+        {
+          "id": "120249783601510752",
+          "name": "evt-ffh-local – local [evt-ffh]",
+          "plan_ad": "evt-ffh-local",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 163.15,
+            "impressions": 65601,
+            "clicks": 814
+          }
+        }
+      ]
+    },
+    {
       "id": "120249783429200752",
       "name": "EVENTS: In the Room — David Hume Kennerly, final weeks [evt-room]",
       "status": "ACTIVE",
-      "effective_status": "IN_PROCESS",
+      "effective_status": "ACTIVE",
       "objective": "OUTCOME_SALES",
       "daily_budget": 6205,
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-10T23:59:00-0700",
       "insights": {
-        "spend": 4601.28,
-        "impressions": 630572,
-        "reach": 170075,
-        "clicks": 33870,
-        "ctr": 5.37
+        "spend": 4670.8,
+        "impressions": 639939,
+        "reach": 171840,
+        "clicks": 34321,
+        "ctr": 5.36
       },
       "ads": [
         {
@@ -1934,8 +1733,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 7.68,
-            "impressions": 978,
+            "spend": 7.72,
+            "impressions": 990,
             "clicks": 35
           }
         },
@@ -1946,8 +1745,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 70.45,
-            "impressions": 6839,
+            "spend": 70.51,
+            "impressions": 6850,
             "clicks": 256
           }
         },
@@ -1958,8 +1757,8 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 19.51,
-            "impressions": 1732,
+            "spend": 19.62,
+            "impressions": 1779,
             "clicks": 128
           }
         },
@@ -1970,9 +1769,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 396.79,
-            "impressions": 51028,
-            "clicks": 2937
+            "spend": 400.7,
+            "impressions": 51831,
+            "clicks": 2967
           }
         },
         {
@@ -1982,9 +1781,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 70.84,
-            "impressions": 9415,
-            "clicks": 464
+            "spend": 74.25,
+            "impressions": 9961,
+            "clicks": 485
           }
         },
         {
@@ -1994,9 +1793,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2140.79,
-            "impressions": 375890,
-            "clicks": 14812
+            "spend": 2182.48,
+            "impressions": 382048,
+            "clicks": 15097
           }
         },
         {
@@ -2006,9 +1805,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 2.53,
-            "impressions": 350,
-            "clicks": 14
+            "spend": 2.61,
+            "impressions": 360,
+            "clicks": 16
           }
         },
         {
@@ -2018,9 +1817,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1017.29,
-            "impressions": 86012,
-            "clicks": 5519
+            "spend": 1037.67,
+            "impressions": 87826,
+            "clicks": 5632
           }
         },
         {
@@ -2122,20 +1921,130 @@
       ]
     },
     {
+      "id": "120249783428240752",
+      "name": "SALT+SCORIA: Lunch at the Library [ss-cafe]",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_AWARENESS",
+      "daily_budget": 1948,
+      "start_time": "2026-11-04T00:00:00-0700",
+      "stop_time": "2027-01-19T23:59:00-0700",
+      "insights": {
+        "spend": 665.4,
+        "impressions": 182343,
+        "reach": 56994,
+        "clicks": 709,
+        "ctr": 0.39
+      },
+      "ads": [
+        {
+          "id": "120249909458530752",
+          "name": "ss-cafe-chili – nearby [ss-cafe] (sized)",
+          "plan_ad": "ss-cafe-chili",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 545.25,
+            "impressions": 144646,
+            "clicks": 520
+          }
+        },
+        {
+          "id": "120249783582220752",
+          "name": "ss-cafe-chili – nearby [ss-cafe]",
+          "plan_ad": "ss-cafe-chili",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 120.15,
+            "impressions": 37697,
+            "clicks": 189
+          }
+        }
+      ]
+    },
+    {
+      "id": "120249783427880752",
+      "name": "SALT+SCORIA: Private dinners and holiday gatherings [ss-private]",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_LEADS",
+      "daily_budget": 4269,
+      "start_time": "2026-11-05T00:00:00-0700",
+      "stop_time": "2026-12-15T23:59:00-0700",
+      "insights": {
+        "spend": 1420.96,
+        "impressions": 109452,
+        "reach": 42167,
+        "clicks": 5467,
+        "ctr": 4.99
+      },
+      "ads": [
+        {
+          "id": "120249909457810752",
+          "name": "ss-private-carousel – regional [ss-private] (sized)",
+          "plan_ad": "ss-private-carousel",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 97.65,
+            "impressions": 8206,
+            "clicks": 329
+          }
+        },
+        {
+          "id": "120249909402890752",
+          "name": "ss-private-dinner – regional [ss-private] (sized)",
+          "plan_ad": "ss-private-dinner",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 1100.76,
+            "impressions": 80684,
+            "clicks": 3826
+          }
+        },
+        {
+          "id": "120249783577080752",
+          "name": "ss-private-carousel – regional [ss-private]",
+          "plan_ad": "ss-private-carousel",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 125.81,
+            "impressions": 9240,
+            "clicks": 604
+          }
+        },
+        {
+          "id": "120249783579400752",
+          "name": "ss-private-dinner – regional [ss-private]",
+          "plan_ad": "ss-private-dinner",
+          "status": "PAUSED",
+          "effective_status": "PAUSED",
+          "insights": {
+            "spend": 96.86,
+            "impressions": 11330,
+            "clicks": 709
+          }
+        }
+      ]
+    },
+    {
       "id": "120249783427650752",
       "name": "TICKETS: Eight chapters, all indoors [tix-galleries]",
       "status": "ACTIVE",
-      "effective_status": "IN_PROCESS",
+      "effective_status": "ACTIVE",
       "objective": "OUTCOME_SALES",
       "daily_budget": 30945,
       "start_time": "2026-11-04T00:00:00-0700",
       "stop_time": "2027-01-19T23:59:00-0700",
       "insights": {
-        "spend": 4215.12,
-        "impressions": 402810,
-        "reach": 87981,
-        "clicks": 22565,
-        "ctr": 5.6
+        "spend": 4553.91,
+        "impressions": 434870,
+        "reach": 94749,
+        "clicks": 23994,
+        "ctr": 5.52
       },
       "ads": [
         {
@@ -2145,9 +2054,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1169.37,
-            "impressions": 122398,
-            "clicks": 6673
+            "spend": 1257.44,
+            "impressions": 133096,
+            "clicks": 7218
           }
         },
         {
@@ -2157,9 +2066,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 267.21,
-            "impressions": 22174,
-            "clicks": 1155
+            "spend": 294.22,
+            "impressions": 24201,
+            "clicks": 1233
           }
         },
         {
@@ -2169,9 +2078,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 667.73,
-            "impressions": 71634,
-            "clicks": 2658
+            "spend": 729.21,
+            "impressions": 76933,
+            "clicks": 2901
           }
         },
         {
@@ -2181,9 +2090,9 @@
           "status": "ACTIVE",
           "effective_status": "ACTIVE",
           "insights": {
-            "spend": 1501.33,
-            "impressions": 118412,
-            "clicks": 5742
+            "spend": 1664.09,
+            "impressions": 132520,
+            "clicks": 6310
           }
         },
         {
@@ -2309,6 +2218,97 @@
       ]
     },
     {
+      "id": "120250248846750752",
+      "name": "TICKETS: Spring break and Easter in the Badlands [tix-spring]",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "daily_budget": 12727,
+      "start_time": "2026-12-29T00:00:00-0700",
+      "stop_time": "2027-01-19T23:59:00-0700",
+      "insights": {
+        "spend": 0,
+        "impressions": 0,
+        "reach": 0,
+        "clicks": 0,
+        "ctr": null
+      },
+      "ads": [
+        {
+          "id": "120250248861910752",
+          "name": "spring-see – farther [tix-spring]",
+          "plan_ad": "spring-see",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 0.0,
+            "impressions": 0,
+            "clicks": 0
+          }
+        },
+        {
+          "id": "120250248861890752",
+          "name": "spring-see – drive [tix-spring]",
+          "plan_ad": "spring-see",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 0.0,
+            "impressions": 0,
+            "clicks": 0
+          }
+        },
+        {
+          "id": "120250248861920752",
+          "name": "spring-carousel – drive [tix-spring]",
+          "plan_ad": "spring-carousel",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 0.0,
+            "impressions": 0,
+            "clicks": 0
+          }
+        },
+        {
+          "id": "120250248865060752",
+          "name": "spring-family – farther [tix-spring] (sized)",
+          "plan_ad": "spring-family",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 0.0,
+            "impressions": 0,
+            "clicks": 0
+          }
+        },
+        {
+          "id": "120250248861950752",
+          "name": "spring-carousel – farther [tix-spring]",
+          "plan_ad": "spring-carousel",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 0.0,
+            "impressions": 0,
+            "clicks": 0
+          }
+        },
+        {
+          "id": "120250248865050752",
+          "name": "spring-family – drive [tix-spring] (sized)",
+          "plan_ad": "spring-family",
+          "status": "ACTIVE",
+          "effective_status": "ACTIVE",
+          "insights": {
+            "spend": 0.0,
+            "impressions": 0,
+            "clicks": 0
+          }
+        }
+      ]
+    },
+    {
       "id": "120250099900210752",
       "name": "RETAIL: 2026 Inaugural Year ornament [shop-ornament]",
       "status": "PAUSED",
@@ -2393,18 +2393,6 @@
       },
       "ads": [
         {
-          "id": "120249909466710752",
-          "name": "mw-carousel – regional [evt-midwinter] (sized)",
-          "plan_ad": "mw-carousel",
-          "status": "ACTIVE",
-          "effective_status": "CAMPAIGN_PAUSED",
-          "insights": {
-            "spend": 68.68,
-            "impressions": 6245,
-            "clicks": 274
-          }
-        },
-        {
           "id": "120249909264990752",
           "name": "mw-dinner – regional [evt-midwinter] (sized)",
           "plan_ad": "mw-dinner",
@@ -2450,6 +2438,18 @@
             "spend": 92.4,
             "impressions": 6832,
             "clicks": 744
+          }
+        },
+        {
+          "id": "120249909466710752",
+          "name": "mw-carousel – regional [evt-midwinter] (sized)",
+          "plan_ad": "mw-carousel",
+          "status": "ACTIVE",
+          "effective_status": "CAMPAIGN_PAUSED",
+          "insights": {
+            "spend": 68.68,
+            "impressions": 6245,
+            "clicks": 274
           }
         },
         {
